@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Account</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <div class="login-card">
+      <section class="panel panel--welcome" aria-label="Welcome">
+        <div class="panel__grid" aria-hidden="true"></div>
+        <svg class="panel__waves" viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,320 Q120,260 200,300 T400,280 L400,500 L0,500 Z" fill="rgba(255,255,255,0.12)" />
+          <path d="M0,380 Q140,320 260,360 T400,340 L400,500 L0,500 Z" fill="rgba(255,255,255,0.08)" />
+          <path d="M0,420 Q100,360 220,400 T400,400 L400,500 L0,500 Z" fill="rgba(0,40,120,0.25)" />
+        </svg>
+        <div class="panel__decor" aria-hidden="true">
+          <span class="decor-line decor-line--1"></span>
+          <span class="decor-line decor-line--2"></span>
+          <span class="decor-dot decor-dot--1"></span>
+          <span class="decor-dot decor-dot--2"></span>
+          <span class="decor-dot decor-dot--3"></span>
+        </div>
+
+        <header class="brand">
+          <span class="brand__icon" aria-hidden="true"></span>
+          <span class="brand__name">COMPANY NAME</span>
+        </header>
+
+        <div class="welcome-copy">
+          <p class="welcome-copy__greeting">Nice to see you again</p>
+          <h1 class="welcome-copy__title">WELCOME BACK</h1>
+          <span class="welcome-copy__rule" aria-hidden="true"></span>
+          <p class="welcome-copy__text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+            incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+      </section>
+
+      <section class="panel panel--form" aria-label="Login">
+        <h2 class="form-title">Login Account</h2>
+        <p class="form-subtext">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+        </p>
+
+        <form class="login-form" action="#" method="post">
+          <label class="field">
+            <span class="visually-hidden">Email ID</span>
+            <input type="email" name="email" placeholder="Email ID" autocomplete="username" required />
+          </label>
+
+          <label class="field">
+            <span class="visually-hidden">Password</span>
+            <input type="password" name="password" placeholder="Password" autocomplete="current-password" required />
+          </label>
+
+          <div class="form-options">
+            <label class="checkbox">
+              <input type="checkbox" name="remember" checked />
+              <span class="checkbox__box" aria-hidden="true"></span>
+              <span class="checkbox__label">Keep me signed in</span>
+            </label>
+            <a href="#" class="form-link">Already a member?</a>
+          </div>
+
+          <button type="submit" class="btn-submit">SUBSCRIBE</button>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
